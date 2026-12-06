@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "MiGodot",
       "DiREDIS",
       "DiPostgreSQLLogo.3colors",
       "DiMYSQL",
-      "MiServerless",
-      "MiGamemaker"
+      "MiServerless"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -42,5 +42,6 @@
   "后端": "MiServerless",
   "数据库/MySQL": "DiMYSQL",
   "数据库/PostgreSQL": "DiPostgreSQLLogo.3colors",
-  "数据库/Redis": "DiREDIS"
+  "数据库/Redis": "DiREDIS",
+  "游戏开发/Godot": "MiGodot"
 }
