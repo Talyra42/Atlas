@@ -19,6 +19,9 @@
       "isHidden": true,
       "sortOrder": "custom",
       "customOrder": [
+        "image-20260209075130-euef91m.png",
+        "image-20260209075459-wax99er.png",
+        "image-20260209080650-v42tn4s.png",
         "image-20260212211102-jhjztt1.png",
         "image-20260212211620-6c5nfmp.png",
         "image-20260212211951-4arjo6d.png",
@@ -145,7 +148,8 @@
       "sortOrder": "custom",
       "customOrder": [
         "MySQL",
-        "PostgreSQL"
+        "PostgreSQL",
+        "Redis"
       ]
     },
     "数据库/MySQL": {
@@ -381,6 +385,95 @@
       "isHidden": false,
       "ctime": 1796528906006,
       "mtime": 1796522810863
+    },
+    "_attachments/image-20260209075130-euef91m.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277066,
+      "mtime": 1796522810667
+    },
+    "_attachments/image-20260209075459-wax99er.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277067,
+      "mtime": 1796522810669
+    },
+    "_attachments/image-20260209080650-v42tn4s.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277067,
+      "mtime": 1796522810671
+    },
+    "数据库/Redis": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Redis 基础教程"
+      ]
+    },
+    "数据库/Redis/Redis 基础教程": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Redis 安装.md",
+        "连接 Redis.md",
+        "Redis 五大数据类型.md",
+        "Go 操作 Redis 五大数据类型.md",
+        "Redis 常用命令.md",
+        "Redis 事务.md",
+        "Redis 锁.md",
+        "Redis 持久化.md"
+      ]
+    },
+    "数据库/Redis/Redis 基础教程/Go 操作 Redis 五大数据类型.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277059,
+      "mtime": 1796529277059
+    },
+    "数据库/Redis/Redis 基础教程/Redis 事务.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277063,
+      "mtime": 1796529277063
+    },
+    "数据库/Redis/Redis 基础教程/Redis 五大数据类型.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277057,
+      "mtime": 1796529277057
+    },
+    "数据库/Redis/Redis 基础教程/Redis 安装.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529276990,
+      "mtime": 1796529276991
+    },
+    "数据库/Redis/Redis 基础教程/Redis 常用命令.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277060,
+      "mtime": 1796529277061
+    },
+    "数据库/Redis/Redis 基础教程/Redis 持久化.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277066,
+      "mtime": 1796529277066
+    },
+    "数据库/Redis/Redis 基础教程/Redis 锁.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277064,
+      "mtime": 1796529277064
+    },
+    "数据库/Redis/Redis 基础教程/连接 Redis.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796529277053,
+      "mtime": 1796529277053
     }
   },
   "showHidden": false,
