@@ -552,7 +552,8 @@
       "sortOrder": "custom",
       "customOrder": [
         "Docker",
-        "Nginx"
+        "Nginx",
+        "PM2"
       ]
     },
     "数据库/MySQL/MySQL 基础教程/环境安装.md": {
@@ -3281,6 +3282,27 @@
       "isHidden": false,
       "ctime": 1796530299011,
       "mtime": 1796530299013
+    },
+    "项目部署/PM2": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "基础认知与快速入门.md",
+        "工程化配置与进阶管理.md"
+      ]
+    },
+    "项目部署/PM2/基础认知与快速入门.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530478306,
+      "mtime": 1796530478307
+    },
+    "项目部署/PM2/工程化配置与进阶管理.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530478309,
+      "mtime": 1796530478309
     }
   },
   "showHidden": false,

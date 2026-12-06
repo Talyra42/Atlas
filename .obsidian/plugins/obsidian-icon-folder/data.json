@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "MiPm2Ecosystem",
       "MiNginx",
       "MiDocker",
       "MiGodot",
-      "DiREDIS",
-      "DiPostgreSQLLogo.3colors"
+      "DiREDIS"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -45,5 +45,6 @@
   "数据库/Redis": "DiREDIS",
   "游戏开发/Godot": "MiGodot",
   "项目部署/Docker": "MiDocker",
-  "项目部署/Nginx": "MiNginx"
+  "项目部署/Nginx": "MiNginx",
+  "项目部署/PM2": "MiPm2Ecosystem"
 }
