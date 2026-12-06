@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "MiApiblueprint",
-      "MiChrome",
-      "MiTypescript",
-      "MiEpub",
-      "MiArchitecture"
+      "FeiReactflow",
+      "FeiZustand",
+      "MiReduxStore",
+      "MiFolderReactComponentsOpen",
+      "MiFolderReactComponents"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -65,5 +65,11 @@
   "前端/前端工程与跨端": "MiEpub",
   "前端/前端基础/TypeScript": "MiTypescript",
   "前端/前端基础/浏览器原理": "MiChrome",
-  "前端/前端基础/Web APIs": "MiApiblueprint"
+  "前端/前端基础/Web APIs": "MiApiblueprint",
+  "前端/前端框架/React": "MiReact",
+  "前端/前端框架/React/React 基础": "MiFolderReactComponents",
+  "前端/前端框架/React/React Fiber": "MiFolderReactComponentsOpen",
+  "前端/前端框架/React/状态管理/Redux.md": "MiReduxStore",
+  "前端/前端框架/React/状态管理/Zustand": "FeiZustand",
+  "前端/前端框架/React/垂直生态与复杂组件/React Flow": "FeiReactflow"
 }
