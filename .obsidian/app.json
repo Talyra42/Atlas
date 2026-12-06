@@ -11,5 +11,6 @@
   "userIgnoreFilters": [
     "_attachments/"
   ],
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "showLineNumber": true
 }

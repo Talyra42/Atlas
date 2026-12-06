@@ -8,10 +8,10 @@ import React, {useState} from 'react';
 const Message = () => {
     // 定义可改变的数据
     const [messages] = useState([
-        {id: '001', title: '消息1', content: 'yyt最可爱啦'},
-        {id: '002', title: "消息2", content: "lc也很可爱"},
-        {id: '003', title: "消息3", content: "yyt和lc要一直一起"},
-        {id: '004', title: "消息4", content: "lc也要!"},
+        {id: '001', title: '消息1', content: '这是消息1的内容'},
+        {id: '002', title: "消息2", content: "这是消息2的内容"},
+        {id: '003', title: "消息3", content: "这是消息3的内容"},
+        {id: '004', title: "消息4", content: "这是消息4的内容"},
     ]);
 
     return (
@@ -100,7 +100,6 @@ messages.map((messageObj) => {
 
 这样就可以获取了, 不妨看一看.
 
-![|425](../../../../../_attachments/GIF%202025-5-16%2021-57-18-20260208235616-6rlf2id.gif)
 
 ## 接收参数
 
@@ -127,4 +126,3 @@ export default Detail;
 
 现在直接就能够看到正常的效果了!
 
-![|275](../../../../../_attachments/GIF%202025-5-16%2021-59-43-20260208235616-mkl5yqu.gif)
