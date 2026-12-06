@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "DiMYSQL",
       "MiServerless",
       "MiGamemaker",
       "MiAndroid",
-      "MiRegedit",
-      "MiDatabase"
+      "MiRegedit"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -39,5 +39,6 @@
   "项目部署": "MiRegedit",
   "移动端": "MiAndroid",
   "游戏开发": "MiGamemaker",
-  "后端": "MiServerless"
+  "后端": "MiServerless",
+  "数据库/MySQL": "DiMYSQL"
 }
