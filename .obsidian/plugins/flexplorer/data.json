@@ -5431,7 +5431,8 @@
       "customOrder": [
         "rich",
         "textual",
-        "streamlit"
+        "streamlit",
+        "sqlalchemy"
       ]
     },
     "后端/Python/第三方库/rich": {
@@ -12917,11 +12918,132 @@
       "isHidden": false,
       "ctime": 1796535716531,
       "mtime": 1796535716531
+    },
+    "后端/Python/第三方库/sqlalchemy": {
+      "isPinned": false,
+      "isHidden": false,
+      "customOrder": [
+        "环境准备.md",
+        "连接与事务.md",
+        "表结构.md",
+        "查询.md",
+        "写入.md",
+        "声明式映射.md",
+        "关系.md",
+        "Session.md",
+        "查询与加载.md",
+        "继承与复杂映射.md",
+        "迁移.md",
+        "分层与 Web.md",
+        "测试.md",
+        "异步与池.md",
+        "性能.md",
+        "扩展与源码.md"
+      ],
+      "sortOrder": "custom",
+      "ctime": 1796563034072,
+      "mtime": 1796563034072
+    },
+    "后端/Python/第三方库/sqlalchemy/环境准备.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563746283,
+      "mtime": 1796563746283
+    },
+    "后端/Python/第三方库/sqlalchemy/连接与事务.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563752753,
+      "mtime": 1796563752753
+    },
+    "后端/Python/第三方库/sqlalchemy/表结构.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563763339,
+      "mtime": 1796563763339
+    },
+    "后端/Python/第三方库/sqlalchemy/查询.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563769177,
+      "mtime": 1796563769177
+    },
+    "后端/Python/第三方库/sqlalchemy/写入.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563774907,
+      "mtime": 1796563774907
+    },
+    "后端/Python/第三方库/sqlalchemy/声明式映射.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563779971,
+      "mtime": 1796563779971
+    },
+    "后端/Python/第三方库/sqlalchemy/关系.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563791945,
+      "mtime": 1796563791945
+    },
+    "后端/Python/第三方库/sqlalchemy/Session.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563796899,
+      "mtime": 1796563796899
+    },
+    "后端/Python/第三方库/sqlalchemy/查询与加载.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563801589,
+      "mtime": 1796563801589
+    },
+    "后端/Python/第三方库/sqlalchemy/继承与复杂映射.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563808114,
+      "mtime": 1796563808114
+    },
+    "后端/Python/第三方库/sqlalchemy/迁移.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563817995,
+      "mtime": 1796563817995
+    },
+    "后端/Python/第三方库/sqlalchemy/分层与 Web.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563822884,
+      "mtime": 1796563822884
+    },
+    "后端/Python/第三方库/sqlalchemy/测试.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563828547,
+      "mtime": 1796563828547
+    },
+    "后端/Python/第三方库/sqlalchemy/异步与池.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563833945,
+      "mtime": 1796563833945
+    },
+    "后端/Python/第三方库/sqlalchemy/性能.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563847219,
+      "mtime": 1796563847219
+    },
+    "后端/Python/第三方库/sqlalchemy/扩展与源码.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796563857930,
+      "mtime": 1796563857930
     }
   },
   "showHidden": false,
   "hidePatterns": [],
-  "newItemPlacement": "top",
+  "newItemPlacement": "bottom",
   "copyPlacement": "above",
   "persistOrderOnCreateDelete": true,
   "debugMode": false
