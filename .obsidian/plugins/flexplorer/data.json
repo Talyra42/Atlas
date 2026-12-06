@@ -19,6 +19,16 @@
       "isHidden": true,
       "sortOrder": "custom",
       "customOrder": [
+        "image-20260215170157-e0caajl.png",
+        "image-20260215170351-x0ihsna.png",
+        "image-20260215170550-r2jurif.png",
+        "image-20260215171506-ucn6f1w.png",
+        "image-20260215171530-csvqmgw.png",
+        "image-20260215172230-62c2bmu.png",
+        "image-20260215172434-52f8nqb.png",
+        "image-20260215172552-ax5wt46.png",
+        "image-20260215173551-uei55pk.png",
+        "image-20260215173650-jkop17z.png",
         "image-20260211133553-zxb4uch.png",
         "image-20260211160500-hr68cyk.png",
         "image-20260211160640-pl65u6i.png",
@@ -541,7 +551,8 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "Docker"
+        "Docker",
+        "Nginx"
       ]
     },
     "数据库/MySQL/MySQL 基础教程/环境安装.md": {
@@ -3161,6 +3172,115 @@
       "isHidden": false,
       "ctime": 1796530158589,
       "mtime": 1796530158591
+    },
+    "_attachments/image-20260215170351-x0ihsna.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299017,
+      "mtime": 1796522810925
+    },
+    "_attachments/image-20260215170157-e0caajl.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299017,
+      "mtime": 1796522810915
+    },
+    "_attachments/image-20260215170550-r2jurif.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299018,
+      "mtime": 1796522810927
+    },
+    "_attachments/image-20260215171506-ucn6f1w.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299018,
+      "mtime": 1796522810929
+    },
+    "_attachments/image-20260215171530-csvqmgw.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299018,
+      "mtime": 1796522810931
+    },
+    "_attachments/image-20260215172230-62c2bmu.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299018,
+      "mtime": 1796522810933
+    },
+    "_attachments/image-20260215172434-52f8nqb.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299018,
+      "mtime": 1796522810935
+    },
+    "_attachments/image-20260215172552-ax5wt46.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299018,
+      "mtime": 1796522810937
+    },
+    "_attachments/image-20260215173551-uei55pk.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299018,
+      "mtime": 1796522810939
+    },
+    "_attachments/image-20260215173650-jkop17z.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299018,
+      "mtime": 1796522810941
+    },
+    "项目部署/Nginx": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Nginx 简介.md",
+        "Nginx 安装.md",
+        "Nginx 服务启停.md",
+        "Nginx 静态站点部署.md",
+        "Nginx 配置文件.md",
+        "Nginx 负载均衡.md"
+      ]
+    },
+    "项目部署/Nginx/Nginx 安装.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299007,
+      "mtime": 1796530299008
+    },
+    "项目部署/Nginx/Nginx 服务启停.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299009,
+      "mtime": 1796530299011
+    },
+    "项目部署/Nginx/Nginx 简介.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299004,
+      "mtime": 1796530299005
+    },
+    "项目部署/Nginx/Nginx 负载均衡.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299016,
+      "mtime": 1796530299017
+    },
+    "项目部署/Nginx/Nginx 配置文件.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299013,
+      "mtime": 1796530299015
+    },
+    "项目部署/Nginx/Nginx 静态站点部署.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796530299011,
+      "mtime": 1796530299013
     }
   },
   "showHidden": false,
