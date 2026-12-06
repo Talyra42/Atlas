@@ -19,6 +19,31 @@
       "isHidden": true,
       "sortOrder": "custom",
       "customOrder": [
+        "2602101620-20260309210529-kah5myk.gif",
+        "image-20260309195520-0eqksye.png",
+        "image-20260309202446-moicy5b.png",
+        "image-20260309203304-gfqujdp.png",
+        "image-20260309204427-tdl9xcs.png",
+        "image-20260309210021-rxbsx07.png",
+        "image-20260309210424-2swnj5w.png",
+        "image-20260309211326-aryftew.png",
+        "image-20260309223404-yzrnt07.png",
+        "image-20260309224655-78dex8l.png",
+        "image-20260313092952-rv8buzi.png",
+        "image-20260314123510-1unpax3.png",
+        "image-20260314123642-1urd759.png",
+        "image-20260314124624-u702q2k.png",
+        "image-20260314131327-yet9crg.png",
+        "image-20260314134024-rrj6qxq.png",
+        "image-20260314140926-0dscg5y.png",
+        "image-20260314142358-g3mxknp.png",
+        "image-20260314142831-92lpnkt.png",
+        "image-20260314144517-1r9fg1r.png",
+        "image-20260314150626-f7l5o3c.png",
+        "image-20260314154405-ghyyn95.png",
+        "image-20260314162520-jnti0us.png",
+        "image-20260316093105-ugz5nq6.png",
+        "image-20260316135019-l0lu8d9.png",
         "image-20260315140000-ymqt4o3.png",
         "image-20260315140205-cadp4er.png",
         "image-20260315140250-zyt4c9u.png",
@@ -4169,7 +4194,8 @@
       "sortOrder": "custom",
       "customOrder": [
         "Maven",
-        "Java 语言基础"
+        "Java 语言基础",
+        "数据持久化"
       ],
       "ctime": 1796530783478,
       "mtime": 1796530783478
@@ -6579,6 +6605,393 @@
       "isHidden": false,
       "ctime": 1796532365842,
       "mtime": 1796532365844
+    },
+    "_attachments/2602101620-20260309210529-kah5myk.gif": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665165,
+      "mtime": 1796522809677
+    },
+    "_attachments/image-20260309195520-0eqksye.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665165,
+      "mtime": 1796522811329
+    },
+    "_attachments/image-20260309202446-moicy5b.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665165,
+      "mtime": 1796522811331
+    },
+    "_attachments/image-20260309203304-gfqujdp.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811333
+    },
+    "_attachments/image-20260309204427-tdl9xcs.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811335
+    },
+    "_attachments/image-20260309210021-rxbsx07.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811337
+    },
+    "_attachments/image-20260309210424-2swnj5w.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811339
+    },
+    "_attachments/image-20260309211326-aryftew.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811341
+    },
+    "_attachments/image-20260309223404-yzrnt07.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811343
+    },
+    "_attachments/image-20260309224655-78dex8l.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811345
+    },
+    "_attachments/image-20260313092952-rv8buzi.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811349
+    },
+    "_attachments/image-20260314123510-1unpax3.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811391
+    },
+    "_attachments/image-20260314123642-1urd759.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665166,
+      "mtime": 1796522811393
+    },
+    "_attachments/image-20260314124624-u702q2k.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811395
+    },
+    "_attachments/image-20260314131327-yet9crg.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811397
+    },
+    "_attachments/image-20260314134024-rrj6qxq.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811403
+    },
+    "_attachments/image-20260314140926-0dscg5y.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811405
+    },
+    "_attachments/image-20260314142358-g3mxknp.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811407
+    },
+    "_attachments/image-20260314142831-92lpnkt.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811409
+    },
+    "_attachments/image-20260314144517-1r9fg1r.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811411
+    },
+    "_attachments/image-20260314150626-f7l5o3c.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811413
+    },
+    "_attachments/image-20260314154405-ghyyn95.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811415
+    },
+    "_attachments/image-20260314162520-jnti0us.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665167,
+      "mtime": 1796522811417
+    },
+    "_attachments/image-20260316093105-ugz5nq6.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665168,
+      "mtime": 1796522811425
+    },
+    "_attachments/image-20260316135019-l0lu8d9.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665168,
+      "mtime": 1796522811427
+    },
+    "后端/Java/数据持久化": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "JDBC",
+        "Mybatis",
+        "Mybatis Plus",
+        "Lombok"
+      ]
+    },
+    "后端/Java/数据持久化/JDBC": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "JDBC 简介.md",
+        "JDBC 查询.md",
+        "JDBC 更新.md",
+        "JDBC 事务.md",
+        "JDBC 批处理.md",
+        "JDBC 连接池.md"
+      ]
+    },
+    "后端/Java/数据持久化/JDBC/JDBC 事务.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665131,
+      "mtime": 1796532665132
+    },
+    "后端/Java/数据持久化/JDBC/JDBC 批处理.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665134,
+      "mtime": 1796532665134
+    },
+    "后端/Java/数据持久化/JDBC/JDBC 更新.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665129,
+      "mtime": 1796532665130
+    },
+    "后端/Java/数据持久化/JDBC/JDBC 查询.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665126,
+      "mtime": 1796532665127
+    },
+    "后端/Java/数据持久化/JDBC/JDBC 简介.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665123,
+      "mtime": 1796532665123
+    },
+    "后端/Java/数据持久化/JDBC/JDBC 连接池.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665136,
+      "mtime": 1796532665137
+    },
+    "后端/Java/数据持久化/Lombok": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "认识 Lombok.md",
+        "核心 POJO 注解.md",
+        "Builder 与工厂模式"
+      ]
+    },
+    "后端/Java/数据持久化/Lombok/Builder 与工厂模式": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Builder 基础.md",
+        "Builder 进阶.md",
+        "SuperBuilder.md"
+      ]
+    },
+    "后端/Java/数据持久化/Lombok/Builder 与工厂模式/Builder 基础.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665160,
+      "mtime": 1796532665161
+    },
+    "后端/Java/数据持久化/Lombok/Builder 与工厂模式/Builder 进阶.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665163,
+      "mtime": 1796532665163
+    },
+    "后端/Java/数据持久化/Lombok/Builder 与工厂模式/SuperBuilder.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665165,
+      "mtime": 1796532665165
+    },
+    "后端/Java/数据持久化/Lombok/核心 POJO 注解.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665158,
+      "mtime": 1796532665158
+    },
+    "后端/Java/数据持久化/Lombok/认识 Lombok.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665154,
+      "mtime": 1796532665155
+    },
+    "后端/Java/数据持久化/Mybatis": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Mybatis 快速入门.md",
+        "Mapper 代理开发.md",
+        "Mybatis 核心配置文件.md",
+        "配置文件实现 CRUD",
+        "注解实现 CRUD.md"
+      ]
+    },
+    "后端/Java/数据持久化/Mybatis/Mapper 代理开发.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665100,
+      "mtime": 1796532665101
+    },
+    "后端/Java/数据持久化/Mybatis/Mybatis 快速入门.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665097,
+      "mtime": 1796532665098
+    },
+    "后端/Java/数据持久化/Mybatis/Mybatis 核心配置文件.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665103,
+      "mtime": 1796532665103
+    },
+    "后端/Java/数据持久化/Mybatis/注解实现 CRUD.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665105,
+      "mtime": 1796532665106
+    },
+    "后端/Java/数据持久化/Mybatis/配置文件实现 CRUD": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "环境准备.md",
+        "查询.md",
+        "添加.md",
+        "修改.md",
+        "删除.md"
+      ]
+    },
+    "后端/Java/数据持久化/Mybatis/配置文件实现 CRUD/修改.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665117,
+      "mtime": 1796532665118
+    },
+    "后端/Java/数据持久化/Mybatis/配置文件实现 CRUD/删除.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665121,
+      "mtime": 1796532665121
+    },
+    "后端/Java/数据持久化/Mybatis/配置文件实现 CRUD/查询.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665112,
+      "mtime": 1796532665112
+    },
+    "后端/Java/数据持久化/Mybatis/配置文件实现 CRUD/添加.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665115,
+      "mtime": 1796532665115
+    },
+    "后端/Java/数据持久化/Mybatis/配置文件实现 CRUD/环境准备.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665108,
+      "mtime": 1796532665108
+    },
+    "后端/Java/数据持久化/Mybatis Plus": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "概述.md",
+        "快速入门.md",
+        "配置日志.md",
+        "CRUD 扩展.md",
+        "条件构造器.md",
+        "代码自动生成器.md"
+      ]
+    },
+    "后端/Java/数据持久化/Mybatis Plus/CRUD 扩展.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665147,
+      "mtime": 1796532665148
+    },
+    "后端/Java/数据持久化/Mybatis Plus/代码自动生成器.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665152,
+      "mtime": 1796532665152
+    },
+    "后端/Java/数据持久化/Mybatis Plus/快速入门.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665141,
+      "mtime": 1796532665142
+    },
+    "后端/Java/数据持久化/Mybatis Plus/条件构造器.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665150,
+      "mtime": 1796532665150
+    },
+    "后端/Java/数据持久化/Mybatis Plus/概述.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665138,
+      "mtime": 1796532665139
+    },
+    "后端/Java/数据持久化/Mybatis Plus/配置日志.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796532665143,
+      "mtime": 1796532665144
     }
   },
   "showHidden": false,
