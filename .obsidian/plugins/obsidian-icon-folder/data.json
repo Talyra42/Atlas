@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "MiPython",
+      "MiGo",
+      "MiJava",
       "MiFolderAndroid",
-      "MiPm2Ecosystem",
-      "MiNginx",
-      "MiDocker",
-      "MiGodot"
+      "MiPm2Ecosystem"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -47,5 +47,8 @@
   "项目部署/Docker": "MiDocker",
   "项目部署/Nginx": "MiNginx",
   "项目部署/PM2": "MiPm2Ecosystem",
-  "移动端/Android基础 + ComposeUI": "MiFolderAndroid"
+  "移动端/Android基础 + ComposeUI": "MiFolderAndroid",
+  "后端/Java": "MiJava",
+  "后端/Go": "MiGo",
+  "后端/Python": "MiPython"
 }
