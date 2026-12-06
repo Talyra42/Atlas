@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "MiFolderAndroid",
       "MiPm2Ecosystem",
       "MiNginx",
       "MiDocker",
-      "MiGodot",
-      "DiREDIS"
+      "MiGodot"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -46,5 +46,6 @@
   "游戏开发/Godot": "MiGodot",
   "项目部署/Docker": "MiDocker",
   "项目部署/Nginx": "MiNginx",
-  "项目部署/PM2": "MiPm2Ecosystem"
+  "项目部署/PM2": "MiPm2Ecosystem",
+  "移动端/Android基础 + ComposeUI": "MiFolderAndroid"
 }
