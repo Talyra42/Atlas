@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "BeiLombok",
-      "BeiMybatisplus",
-      "BeiMybatis",
-      "BeiJDBCIcon",
-      "MiMaven"
+      "BeiSpringSecurity",
+      "BeiMvcModel",
+      "BeiSpringboot",
+      "BeiSpring",
+      "BeiLombok"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -55,5 +55,9 @@
   "后端/Java/数据持久化/JDBC": "BeiJDBCIcon",
   "后端/Java/数据持久化/Mybatis": "BeiMybatis",
   "后端/Java/数据持久化/Mybatis Plus": "BeiMybatisplus",
-  "后端/Java/数据持久化/Lombok": "BeiLombok"
+  "后端/Java/数据持久化/Lombok": "BeiLombok",
+  "后端/Java/Spring 企业级开发/Spring": "BeiSpring",
+  "后端/Java/Spring 企业级开发/Spring Boot": "BeiSpringboot",
+  "后端/Java/Spring 企业级开发/Spring MVC": "BeiMvcModel",
+  "后端/Java/Spring 企业级开发/Spring Security": "BeiSpringSecurity"
 }
