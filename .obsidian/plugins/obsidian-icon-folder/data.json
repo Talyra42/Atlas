@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "MiApiblueprint",
       "MiChrome",
       "MiTypescript",
       "MiEpub",
-      "MiArchitecture",
-      "FeiBrowserBasic"
+      "MiArchitecture"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -64,5 +64,6 @@
   "前端/前端框架": "MiArchitecture",
   "前端/前端工程与跨端": "MiEpub",
   "前端/前端基础/TypeScript": "MiTypescript",
-  "前端/前端基础/浏览器原理": "MiChrome"
+  "前端/前端基础/浏览器原理": "MiChrome",
+  "前端/前端基础/Web APIs": "MiApiblueprint"
 }
