@@ -7,5 +7,8 @@
   "trashOption": "none",
   "defaultViewMode": "preview",
   "showInlineTitle": true,
-  "readableLineLength": true
+  "readableLineLength": true,
+  "userIgnoreFilters": [
+    "_attachments/"
+  ]
 }

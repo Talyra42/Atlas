@@ -1,0 +1,285 @@
+{
+  "items": {
+    "/": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "_attachments",
+        "前端",
+        "后端",
+        "移动端",
+        "数据库",
+        "项目部署",
+        "游戏开发"
+      ]
+    },
+    "_attachments": {
+      "isPinned": false,
+      "isHidden": true,
+      "sortOrder": "custom",
+      "customOrder": [
+        "image-20260207195203-u309utr.png",
+        "image-20260207201832-bg7i12c.png",
+        "image-20260207203102-xv4l9s9.png",
+        "image-20260207203821-eq392pb.png",
+        "image-20260207213654-bopnmcu.png",
+        "image-20260207213830-etmd5p4.png",
+        "Pasted image 20260206103014-20260207181850-696ohut.png",
+        "Pasted image 20260206103652-20260207181850-10j54z2.png",
+        "Pasted image 20260206112050-20260207181850-qb0g4q0.png",
+        "Pasted image 20260206112222-20260207181850-keuc57g.png",
+        "Pasted image 20260206132232-20260207181850-zd5099y.png",
+        "Pasted image 20260206133808-20260207181850-bjy27rk.png"
+      ]
+    },
+    "_attachments/Pasted image 20260206103014-20260207181850-696ohut.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542503,
+      "mtime": 1796522810263
+    },
+    "_attachments/Pasted image 20260206103652-20260207181850-10j54z2.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542504,
+      "mtime": 1796522810265
+    },
+    "_attachments/Pasted image 20260206112050-20260207181850-qb0g4q0.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542504,
+      "mtime": 1796522810267
+    },
+    "_attachments/Pasted image 20260206112222-20260207181850-keuc57g.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542504,
+      "mtime": 1796522810269
+    },
+    "_attachments/Pasted image 20260206132232-20260207181850-zd5099y.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542504,
+      "mtime": 1796522810271
+    },
+    "_attachments/Pasted image 20260206133808-20260207181850-bjy27rk.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542504,
+      "mtime": 1796522810273
+    },
+    "_attachments/image-20260207195203-u309utr.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542504,
+      "mtime": 1796522810629
+    },
+    "_attachments/image-20260207201832-bg7i12c.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542505,
+      "mtime": 1796522810631
+    },
+    "_attachments/image-20260207203102-xv4l9s9.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542505,
+      "mtime": 1796522810633
+    },
+    "_attachments/image-20260207203821-eq392pb.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542505,
+      "mtime": 1796522810635
+    },
+    "_attachments/image-20260207213654-bopnmcu.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542505,
+      "mtime": 1796522810637
+    },
+    "_attachments/image-20260207213830-etmd5p4.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542505,
+      "mtime": 1796522810640
+    },
+    "前端": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Temp.md"
+      ]
+    },
+    "前端/Temp.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796526918182,
+      "mtime": 1796526918182
+    },
+    "后端": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Temp.md"
+      ]
+    },
+    "后端/Temp.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796525731127,
+      "mtime": 1796525744041
+    },
+    "数据库": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "MySQL"
+      ]
+    },
+    "数据库/MySQL": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "MySQL 基础教程"
+      ]
+    },
+    "数据库/MySQL/MySQL 基础教程": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "环境安装.md",
+        "基础使用.md",
+        "单表查询.md",
+        "常用函数.md",
+        "一对多关系.md",
+        "一对一关系.md",
+        "多对多关系.md",
+        "连表查询.md",
+        "子查询.md",
+        "索引.md",
+        "视图.md"
+      ]
+    },
+    "游戏开发": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Temp.md"
+      ]
+    },
+    "游戏开发/Temp.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796525767550,
+      "mtime": 1796525767550
+    },
+    "移动端": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Temp.md"
+      ]
+    },
+    "移动端/Temp.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796525765976,
+      "mtime": 1796525765976
+    },
+    "项目部署": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Temp.md"
+      ]
+    },
+    "项目部署/Temp.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796525763363,
+      "mtime": 1796525763363
+    },
+    "数据库/MySQL/MySQL 基础教程/环境安装.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542494,
+      "mtime": 1796527542495
+    },
+    "数据库/MySQL/MySQL 基础教程/基础使用.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542485,
+      "mtime": 1796527542487
+    },
+    "数据库/MySQL/MySQL 基础教程/单表查询.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542483,
+      "mtime": 1796527542484
+    },
+    "数据库/MySQL/MySQL 基础教程/常用函数.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542492,
+      "mtime": 1796527542493
+    },
+    "数据库/MySQL/MySQL 基础教程/一对多关系.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542481,
+      "mtime": 1796527542482
+    },
+    "数据库/MySQL/MySQL 基础教程/一对一关系.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542478,
+      "mtime": 1796527542480
+    },
+    "数据库/MySQL/MySQL 基础教程/多对多关系.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542488,
+      "mtime": 1796527542489
+    },
+    "数据库/MySQL/MySQL 基础教程/连表查询.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542502,
+      "mtime": 1796527542503
+    },
+    "数据库/MySQL/MySQL 基础教程/子查询.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542489,
+      "mtime": 1796527542491
+    },
+    "数据库/MySQL/MySQL 基础教程/索引.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542497,
+      "mtime": 1796527542499
+    },
+    "数据库/MySQL/MySQL 基础教程/视图.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796527542500,
+      "mtime": 1796527542501
+    }
+  },
+  "showHidden": false,
+  "hidePatterns": [],
+  "newItemPlacement": "top",
+  "copyPlacement": "above",
+  "persistOrderOnCreateDelete": true,
+  "debugMode": false
+}
