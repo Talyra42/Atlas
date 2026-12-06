@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "MiNext",
       "FeiPiniaLogo",
       "MiVuexStore",
       "MiFolderVuexStore",
-      "MiFolderVue",
-      "MiVue"
+      "MiFolderVue"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -77,5 +77,6 @@
   "前端/前端框架/Vue/Vue3 基础": "MiFolderVue",
   "前端/前端框架/Vue/状态管理": "MiFolderVuexStore",
   "前端/前端框架/Vue/状态管理/Vuex": "MiVuexStore",
-  "前端/前端框架/Vue/状态管理/Pinia.md": "FeiPiniaLogo"
+  "前端/前端框架/Vue/状态管理/Pinia.md": "FeiPiniaLogo",
+  "前端/前端框架/Next.js": "MiNext"
 }
