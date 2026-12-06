@@ -1,0 +1,11 @@
+# Obsidian 设备相关文件（不随仓库同步）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# 回收站
+.trash/
+
+# 系统文件
+.DS_Store
+Thumbs.db
