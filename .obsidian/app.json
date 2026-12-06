@@ -10,5 +10,6 @@
   "readableLineLength": true,
   "userIgnoreFilters": [
     "_attachments/"
-  ]
+  ],
+  "alwaysUpdateLinks": true
 }
