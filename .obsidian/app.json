@@ -4,5 +4,8 @@
   "newLinkFormat": "relative",
   "useMarkdownLinks": true,
   "promptDelete": false,
-  "trashOption": "none"
+  "trashOption": "none",
+  "defaultViewMode": "preview",
+  "showInlineTitle": true,
+  "readableLineLength": true
 }
